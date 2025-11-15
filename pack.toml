@@ -1,0 +1,13 @@
+name = "Optipack"
+author = "jzx333"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f6d480b35b340b6dd6d4cfa49227a3b3c72a2d9f77666b7ea4e2d8be7cda2c65"
+
+[versions]
+fabric = "0.18.0"
+minecraft = "1.21.8"
